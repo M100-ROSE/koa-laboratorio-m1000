@@ -1,0 +1,20 @@
+{
+  "name": "koa-laboratorio-m1000",
+  "version": "1.0.0",
+  "description": "API de agendamento do laboratorio de fisica com Koa - M-1000",
+  "private": true,
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@koa/router": "^13.1.0",
+    "koa": "^2.16.1",
+    "koa-bodyparser": "^4.4.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
